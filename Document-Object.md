@@ -63,6 +63,24 @@ app.alert("The Author is: " + doc.author)
 ## icons
 
 ## info
+Ability to access all document metadata. Not case sensitive
+
+- Title
+- Author
+- Authors
+- Subject
+- Keywords
+- Creator
+- Producer
+- CreationDate
+- ModDate
+- Trapped 
+
+Many of these can be accessed independently.
+
+`doc.title` would be the same as `doc.info.Title
+
+
 
 ## innerAppWindowRect
 
